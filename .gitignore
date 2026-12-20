@@ -1,21 +1,26 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
 
 # Python
 __pycache__/
 *.py[cod]
-venv/
 .venv/
+venv/
+.pytest_cache/
 
-# Environment variables
-.env
-.env.*
+# Node
+node_modules/
+dist/
 
-# IDE
+# Editors / OS
 .vscode/
-
-# OS
+.idea/
 .DS_Store
 Thumbs.db
 
-# Frontend
-node_modules/
-dist/
+# Logs
+*.log
